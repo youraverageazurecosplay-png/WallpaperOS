@@ -1,0 +1,29 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.triggerbot'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+application {
+    mainClass = 'com.triggerbot.wallpaper.TriggerbotWallpaperApp'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar') {
+    manifest {
+        attributes(
+            'Main-Class': application.mainClass.get()
+        )
+    }
+    from('LICENSE')
+}
