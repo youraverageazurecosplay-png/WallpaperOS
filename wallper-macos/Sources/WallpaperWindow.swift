@@ -13,7 +13,7 @@ final class WallpaperWindow: NSWindow {
             screen: screen
         )
 
-        level = .desktop
+        level = NSWindow.Level(rawValue: Int(CGWindowLevelForKey(.desktopWindow)))
         collectionBehavior = [.canJoinAllSpaces, .stationary, .ignoresCycle]
         isOpaque = true
         backgroundColor = .black

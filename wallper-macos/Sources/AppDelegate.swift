@@ -211,7 +211,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func nextEligibleWallpaper(after currentID: String) -> WallpaperAsset {
         let eligible = store.allWallpapers().filter { !$0.isPremium || premiumManager.isUnlocked }
         guard !eligible.isEmpty else {
-            return WallpaperCatalog.builtInWallpapers[0]
+            return WallpaperCatalog.builtInWallpapers()[0]
         }
         guard let currentIndex = eligible.firstIndex(where: { $0.id == currentID }) else {
             return eligible[0]

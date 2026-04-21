@@ -1,8 +1,11 @@
 import AppKit
 
 let app = NSApplication.shared
-let delegate = AppDelegate()
 
 app.setActivationPolicy(.accessory)
-app.delegate = delegate
-app.run()
+
+Task { @MainActor in
+    let delegate = AppDelegate()
+    app.delegate = delegate
+    app.run()
+}

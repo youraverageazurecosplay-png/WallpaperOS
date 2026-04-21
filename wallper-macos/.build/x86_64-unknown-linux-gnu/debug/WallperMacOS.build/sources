@@ -1,0 +1,13 @@
+/workspaces/codespaces-blank/wallper-macos/Sources/AppDelegate.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/ControlPanelController.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/DisplayLinkDriver.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/LaunchAtLoginManager.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/PremiumManager.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/StatusItemController.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperController.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperDownloadManager.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperModels.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperStore.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperView.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperWindow.swift
+/workspaces/codespaces-blank/wallper-macos/Sources/main.swift

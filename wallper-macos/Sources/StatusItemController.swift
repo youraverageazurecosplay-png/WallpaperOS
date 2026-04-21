@@ -13,7 +13,7 @@ final class StatusItemController {
     private let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
 
     init() {
-        updateButtonTitle()
+        item.button?.title = "WP"
         
         let menu = NSMenu()
         menu.addItem(withTitle: "Open Control Panel", action: #selector(openPanel), keyEquivalent: "")
@@ -32,25 +32,8 @@ final class StatusItemController {
         menu.addItem(withTitle: "Quit", action: #selector(quit), keyEquivalent: "q")
         menu.items.forEach { $0.target = self }
         item.menu = menu
-        
-        NotificationCenter.default.addObserver(
-            self,
-            selector: #selector(premiumStatusChanged),
-            name: .premiumStatusChanged,
-            object: nil
-        )
     }
     
-    private func updateButtonTitle() {
-        let isPremium = PreferencesManager.shared.isPremium
-        item.button?.title = isPremium ? "WP" : "TB"
-    }
-    
-    @objc
-    private func premiumStatusChanged() {
-        updateButtonTitle()
-    }
-
     @objc
     private func openPanel() {
         onOpenPanel?()

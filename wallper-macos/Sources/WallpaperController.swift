@@ -2,7 +2,7 @@ import AppKit
 
 final class WallpaperController {
     private var windows: [WallpaperWindow] = []
-    private var wallpaper: WallpaperAsset = WallpaperCatalog.builtInWallpapers[0]
+    private var wallpaper: WallpaperAsset = WallpaperCatalog.builtInWallpapers()[0]
     private var motionEnabled = true
     private var showsOverlay = true
 

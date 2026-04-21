@@ -1,0 +1,439 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.WallperMacOS-x86_64-unknown-linux-gnu-debug.module" : {
+      "executable" : "/home/linuxbrew/.linuxbrew/Cellar/swift/6.2.4/libexec/bin/swiftc",
+      "fileList" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/sources",
+      "importPath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/ControlPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/DisplayLinkDriver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/LaunchAtLoginManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/PremiumManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/StatusItemController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperDownloadManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/swift-version-2C347D80D5C5DB36.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "WallperMacOS",
+      "moduleOutputPath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/Modules/WallperMacOS.swiftmodule",
+      "objects" : [
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/AppDelegate.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/ControlPanelController.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/DisplayLinkDriver.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/LaunchAtLoginManager.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/PremiumManager.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/StatusItemController.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperController.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperDownloadManager.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperModels.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperStore.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperView.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperWindow.swift.o",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-unknown-linux-gnu",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j2",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "WallperMacOS_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-g",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "wallper_macos",
+        "-Xcc",
+        "-fno-omit-frame-pointer"
+      ],
+      "outputFileMapPath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/ControlPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/DisplayLinkDriver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/LaunchAtLoginManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/PremiumManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/StatusItemController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperDownloadManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/Modules/WallperMacOS.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/workspaces/codespaces-blank/wallper-macos/Sources/AppDelegate.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/ControlPanelController.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/DisplayLinkDriver.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/LaunchAtLoginManager.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/PremiumManager.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/StatusItemController.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperController.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperDownloadManager.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperModels.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperStore.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperView.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperWindow.swift",
+        "/workspaces/codespaces-blank/wallper-macos/Sources/main.swift"
+      ],
+      "tempsPath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "WallperMacOS" : [
+      "/home/linuxbrew/.linuxbrew/Cellar/swift/6.2.4/libexec/bin/swiftc",
+      "-module-name",
+      "WallperMacOS",
+      "-package-name",
+      "wallper_macos",
+      "-c",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/AppDelegate.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/ControlPanelController.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/DisplayLinkDriver.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/LaunchAtLoginManager.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/PremiumManager.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/StatusItemController.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperController.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperDownloadManager.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperModels.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperStore.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperView.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperWindow.swift",
+      "/workspaces/codespaces-blank/wallper-macos/Sources/main.swift",
+      "-I",
+      "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/Modules",
+      "-target",
+      "x86_64-unknown-linux-gnu",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j2",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "WallperMacOS_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-g",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "wallper_macos",
+      "-Xcc",
+      "-fno-omit-frame-pointer",
+      "-driver-use-frontend-path",
+      "/home/linuxbrew/.linuxbrew/Cellar/swift/6.2.4/libexec/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "WallperMacOS" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/ControlPanelController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/DisplayLinkDriver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/LaunchAtLoginManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/PremiumManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/StatusItemController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperDownloadManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/WallpaperWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/Sources/main.swift"
+        }
+      ],
+      "outputFilePath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/sources"
+    },
+    "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/ControlPanelController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/DisplayLinkDriver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/LaunchAtLoginManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/PremiumManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/StatusItemController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperDownloadManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallpaperWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/WallperMacOS.swiftmodule.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/WallperMacOS.product/Objects.LinkFileList"
+    },
+    "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/swift-version-2C347D80D5C5DB36.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/home/linuxbrew/.linuxbrew/Cellar/swift/6.2.4/libexec/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/workspaces/codespaces-blank/wallper-macos/.build/x86_64-unknown-linux-gnu/debug/swift-version-2C347D80D5C5DB36.txt"
+    }
+  }
+}
